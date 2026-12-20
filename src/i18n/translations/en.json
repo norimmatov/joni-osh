@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "locations": "Locations",
+    "reviews": "Reviews"
+  },
+  "hero": {
+    "title": "Joni Osh #1",
+    "subtitle": "Mehr Muhabbat ila",
+    "description": "Authentic Samarkand Plov Center since 2014. The heart of Uzbek hospitality.",
+    "cta": "Get Directions",
+    "hours": "Open Daily 11:00 – 23:00",
+    "halal": "100% Halal Certified"
+  },
+  "kazans": {
+    "title": "6 Live Kazans",
+    "description": "Every day we prepare 6 giant kazans of authentic Samarkand plov using traditional wood-fire techniques.",
+    "eyebrow": "Wood-Fire Tradition",
+    "label": "Kazan #{number}",
+    "status": {
+      "freshHot": "Fresh & Hot",
+      "ready": "Ready",
+      "simmering": "Simmering"
+    },
+    "names": {
+      "sofi": "Sofi (Classic Samarkand)",
+      "toy": "ToYoshi (Wedding Plov)",
+      "dehkon": "Dehkon (Farmer Style)",
+      "buxorocha": "Buxorocha (Bukhara Style)",
+      "aromatniy": "Aromatniy (Garlic & Quail)",
+      "zomin": "Zomin (Special Mountain)"
+    }
+  },
+  "combo": {
+    "title": "The Legend Combo",
+    "description": "Our signature set for the complete experience.",
+    "items": {
+      "plov": "0.7 Plov portion",
+      "tea": "Refreshing Lemon Tea",
+      "non": "Half Traditional Non (Bread)",
+      "salad": "Fresh Carrot & Onion Salad"
+    },
+    "price": "≈ 98,000 UZS",
+    "recommended": "Recommended tourist combination"
+  },
+  "common": {
+    "callNow": "Call Now",
+    "getDirections": "Get Directions"
+  },
+  "locations": {
+    "title": "Our Branches",
+    "subtitle": "Visit us in Samarkand — four convenient locations.",
+    "map": "Open in map",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "hours": "Open Daily",
+    "sokola": "Sokola 3",
+    "galaba": "Galaba 56",
+    "samarkand": "Samarkand Branch 3",
+    "konigil": "Konigil"
+  },
+  "reviews": {
+    "title": "Verified Reviews",
+    "subtitle": "What our guests say about us.",
+    "showOriginal": "Show original",
+    "showTranslation": "Show translation",
+    "items": {
+      "sergey": {
+        "name": "Sergey AI",
+        "text": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!",
+        "textTranslation": "Сергей AI побывал в Самарканде и попробовал наш плов. Лучшее, что я ел месяцы!"
+      },
+      "strBr": {
+        "name": "Str Br",
+        "text": "Str Br from London: authentic atmosphere, generous portions, friendly staff.",
+        "textTranslation": "Str Br Londondan keldi: an'anaviy atmosfera, hayratli bo'qimlar, do'stona xizmat."
+      },
+      "inna": {
+        "name": "Inna Li",
+        "text": "Inna Li loved the halal certification and traditional cooking methods.",
+        "textTranslation": "Инна Ли халоф sertifikatiga va an'anaviy pishirish usullariga mulohaza qildi."
+      },
+      "dmitry": {
+        "name": "Дмитрий Колодаев",
+        "text": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money.",
+        "textTranslation": "Дмитрий Колодаев: удивительный плов, идеальный баланс специй, отличное соотношение цены и качества."
+      }
+    }
+  },
+  "footer": {
+    "title": "Joni Osh #1",
+    "payment": "Payment methods",
+    "cash": "Cash",
+    "card": "Card",
+    "transfer": "Transfer",
+    "delivery": "Delivery",
+    "instagram": "Instagram",
+    "email": "jonibekktl@mail.ru"
+  },
+  "sticky": {
+    "getDirections": "Get Directions",
+    "callNow": "Call Now"
+  }
+}

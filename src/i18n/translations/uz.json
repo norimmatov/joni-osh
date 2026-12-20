@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "menu": "Menyu",
+    "locations": "Filiallar",
+    "reviews": "Sharhlar"
+  },
+  "hero": {
+    "title": "Joni Osh #1",
+    "subtitle": "Mehr Muhabbat ila",
+    "description": "2014-yildan buyon Samarqand osh markazi. O'zbek mehmondo'stligining yuragi.",
+    "cta": "Yo'nalish olish",
+    "hours": "Har kuni 11:00 – 23:00",
+    "halal": "100% Halol"
+  },
+  "kazans": {
+    "title": "6ta Qozon",
+    "description": "Har kuni biz olovda haqiqiy Samarqand oshining 6 ta ulkan qozonini tayyorlaymiz.",
+    "eyebrow": "O'shgi yurak",
+    "label": "Qozon #{number}",
+    "status": {
+      "freshHot": "Yaxlit va sovuq",
+      "ready": "Tayyor",
+      "simmering": "Tashabbat etmoqda"
+    },
+    "names": {
+      "sofi": "Sofi (Asoliy Samarqand)",
+      "toy": "To'Yoshi (Tuylar oshini)",
+      "dehkon": "Dehkon (Dehkon uslubida)",
+      "buxorocha": "Buxorocha (Buxoro shilpidi)",
+      "aromatniy": "Aromatniy (Somon va qush kunami)",
+      "zomin": "Zomin (Tog' Special)"
+    }
+  },
+  "combo": {
+    "title": "Afsonaviy Kombo",
+    "description": "To'liq ta'm lazzati uchun maxsus to'plamimiz.",
+    "items": {
+      "plov": "0.7 Osh",
+      "tea": "Limoni choy",
+      "non": "Yarim non",
+      "salad": "Achchiq-chuchuk"
+    },
+    "price": "≈ 98,000 so'm",
+    "recommended": "To'liq tajribali kombo"
+  },
+  "common": {
+    "callNow": "Qo'ng'iroq",
+    "getDirections": "Yo'nalish"
+  },
+  "locations": {
+    "title": "Filiallarimiz",
+    "subtitle": "Samarqandda barpoq joylamiz — to'rtta qulay joy.",
+    "map": "Kartada ochish",
+    "phone": "Aloqa tel.",
+    "telegram": "Telegram",
+    "hours": "Har kuni",
+    "sokola": "Sokola 3",
+    "galaba": "Galaba 56",
+    "samarkand": "Samarqand filial 3",
+    "konigil": "Konigil"
+  },
+  "reviews": {
+    "title": "Tasdiqlangan sharhlar",
+    "subtitle": "Mijozlarimiz nima aytadigan.",
+    "showOriginal": "Asosiy matn",
+    "showTranslation": "Tarjima ko'rish",
+    "items": {
+      "sergey": {
+        "name": "Сергей AI",
+        "text": "Сергей AI Самаркандга keldi va pishlagan oshimizni istagan. Oxirgi oylarda eng yaxshisi!",
+        "textTranslation": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!"
+      },
+      "strBr": {
+        "name": "Str Br",
+        "text": "Str Br Londondan keldi: an'anaviy atmosfera, hayratli bo'qimlar, do'stona xizmat.",
+        "textTranslation": "Str Br from London: authentic atmosphere, generous portions, friendly staff."
+      },
+      "inna": {
+        "name": "Инна Ли",
+        "text": "Инна Ли халоф sertifikatiga va an'anaviy pishirish usullariga mulohaza qildi.",
+        "textTranslation": "Inna Li loved the halal certification and traditional cooking methods."
+      },
+      "dmitry": {
+        "name": "Дмитрий Колодаев",
+        "text": "Дмитрий Колодаев: ajoyib posh, masolalar muloqoti chuqur, narx-baqri yaxshiroq.",
+        "textTranslation": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money."
+      }
+    }
+  },
+  "footer": {
+    "title": "Joni Osh #1",
+    "payment": "To'lov usullari",
+    "cash": "Naqod",
+    "card": "Karta",
+    "transfer": "Havola",
+    "delivery": "Yetkazib berish",
+    "instagram": "@joni_osh001",
+    "email": "jonibekktl@mail.ru"
+  },
+  "sticky": {
+    "getDirections": "Yo'nalish olish",
+    "callNow": "Qo'ng'iroq"
+  }
+}

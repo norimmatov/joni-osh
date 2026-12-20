@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "menu": "Меню",
+    "locations": "Филиалы",
+    "reviews": "Отзывы"
+  },
+  "hero": {
+    "title": "Джони Ош #1",
+    "subtitle": "С любовью и заботой",
+    "description": "Самаркандский центр плова с 2014 года. Сердце узбекского гостеприимства.",
+    "cta": "Как проехать",
+    "hours": "Ежедневно 11:00 – 23:00",
+    "halal": "100% Халяль"
+  },
+  "kazans": {
+    "title": "6 Видов Казанов",
+    "description": "Каждый день мы готовим 6 огромных казанов аутентичного самаркандского плова на живом огне.",
+    "eyebrow": "Древесный огонь",
+    "label": "Казан #{number}",
+    "status": {
+      "freshHot": "Свежее и горячо",
+      "ready": "Готово",
+      "simmering": "Типятся"
+    },
+    "names": {
+      "sofi": "Сofi (Классический Самарканд)",
+      "toy": "To'Yoshi (Плов на свадьбе)",
+      "dehkon": "Dehkon (Фермерский стиль)",
+      "buxorocha": "Buxorocha (Бухарский стиль)",
+      "aromatniy": "Aromatniy (Чеснок и перепелка)",
+      "zomin": "Zomin (Горная Special)"
+    }
+  },
+  "combo": {
+    "title": "Легендарный Комбо",
+    "description": "Наш фирменный набор для полного наслаждения вкусом.",
+    "items": {
+      "plov": "0.7 Плов",
+      "tea": "Лимонный чай",
+      "non": "Половина лепешки",
+      "salad": "Салат ачик-чучук"
+    },
+    "price": "≈ 98,000 сум",
+    "recommended": "Рекомендуемая туристическая комбинация"
+  },
+  "common": {
+    "callNow": "Позвонить",
+    "getDirections": "Как проехать"
+  },
+  "locations": {
+    "title": "Наши Филиалы",
+    "subtitle": "Посетите нас в Самарканде — четыре удобные локации.",
+    "map": "Открыть в карте",
+    "phone": "Телефон",
+    "telegram": "Телеграм",
+    "hours": "Ежедневно",
+    "sokola": "Сокола 3",
+    "galaba": "Галаба 56",
+    "samarkand": "Филиал 3 Самарканд",
+    "konigil": "Конигил"
+  },
+  "reviews": {
+    "title": "Проверианные отзывы",
+    "subtitle": "Что наши гости говорят о нас.",
+    "showOriginal": "Показать оригинал",
+    "showTranslation": "Показать перевод",
+    "items": {
+      "sergey": {
+        "name": "Сергей AI",
+        "text": "Сергей AI побывал в Самарканде и попробовал наш плов. Лучшее, что я ел месяцы!",
+        "textTranslation": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!"
+      },
+      "strBr": {
+        "name": "Str Br",
+        "text": "Str Br из Лондона: аутентичная атмосфера, щедрые порции, дружелюбный персонал.",
+        "textTranslation": "Str Br from London: authentic atmosphere, generous portions, friendly staff."
+      },
+      "inna": {
+        "name": "Инна Ли",
+        "text": "Инна Ли оценила сертификат халяль и традиционные методы приготовления.",
+        "textTranslation": "Inna Li loved the halal certification and traditional cooking methods."
+      },
+      "dmitry": {
+        "name": "Дмитрий Колодаев",
+        "text": "Дмитрий Колодаев: удивительный плов, идеальный баланс специй, отличное соотношение цены и качества.",
+        "textTranslation": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money."
+      }
+    }
+  },
+  "footer": {
+    "title": "Джони Ош #1",
+    "payment": "Способы оплаты",
+    "cash": "Наличные",
+    "card": "Карта",
+    "transfer": "Перевод",
+    "delivery": "Доставка",
+    "instagram": "Instagram",
+    "email": "jonibekktl@mail.ru"
+  },
+  "sticky": {
+    "getDirections": "Как проехать",
+    "callNow": "Позвонить"
+  }
+}
