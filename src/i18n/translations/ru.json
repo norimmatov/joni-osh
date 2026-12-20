@@ -67,23 +67,23 @@
     "items": {
       "sergey": {
         "name": "Сергей AI",
-        "text": "Сергей AI побывал в Самарканде и попробовал наш плов. Лучшее, что я ел месяцы!",
-        "textTranslation": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!"
+        "text": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!",
+        "textTranslation": "Сергей AI побывал в Самарканде и попробовал наш плов. Лучшее, что я ел месяцы!"
       },
       "strBr": {
         "name": "Str Br",
-        "text": "Str Br из Лондона: аутентичная атмосфера, щедрые порции, дружелюбный персонал.",
-        "textTranslation": "Str Br from London: authentic atmosphere, generous portions, friendly staff."
+        "text": "Str Br from London: authentic atmosphere, generous portions, friendly staff.",
+        "textTranslation": "Str Br из Лондона: аутентичная атмосфера, щедрые порции, дружелюбный персонал."
       },
       "inna": {
         "name": "Инна Ли",
-        "text": "Инна Ли оценила сертификат халяль и традиционные методы приготовления.",
-        "textTranslation": "Inna Li loved the halal certification and traditional cooking methods."
+        "text": "Inna Li loved the halal certification and traditional cooking methods.",
+        "textTranslation": "Инна Ли оценила сертификат халяль и традиционные методы приготовления."
       },
       "dmitry": {
         "name": "Дмитрий Колодаев",
-        "text": "Дмитрий Колодаев: удивительный плов, идеальный баланс специй, отличное соотношение цены и качества.",
-        "textTranslation": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money."
+        "text": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money.",
+        "textTranslation": "Дмитрий Колодаев: удивительный плов, идеальный баланс специй, отличное соотношение цены и качества."
       }
     }
   },

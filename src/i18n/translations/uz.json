@@ -67,23 +67,23 @@
     "items": {
       "sergey": {
         "name": "Сергей AI",
-        "text": "Сергей AI Самаркандга keldi va pishlagan oshimizni istagan. Oxirgi oylarda eng yaxshisi!",
-        "textTranslation": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!"
+        "text": "Sergey AI visited Samarkand and tried our plov. The best I've had in months!",
+        "textTranslation": "Сергей AI Самаркандга keldi va pishlagan oshimizni istagan. Oxirgi oylarda eng yaxshisi!"
       },
       "strBr": {
         "name": "Str Br",
-        "text": "Str Br Londondan keldi: an'anaviy atmosfera, hayratli bo'qimlar, do'stona xizmat.",
-        "textTranslation": "Str Br from London: authentic atmosphere, generous portions, friendly staff."
+        "text": "Str Br from London: authentic atmosphere, generous portions, friendly staff.",
+        "textTranslation": "Str Br Londondan keldi: an'anaviy atmosfera, hayratli bo'qimlar, do'stona xizmat."
       },
       "inna": {
         "name": "Инна Ли",
-        "text": "Инна Ли халоф sertifikatiga va an'anaviy pishirish usullariga mulohaza qildi.",
-        "textTranslation": "Inna Li loved the halal certification and traditional cooking methods."
+        "text": "Inna Li loved the halal certification and traditional cooking methods.",
+        "textTranslation": "Инна Ли халоф sertifikatiga va an'anaviy pishirish usullariga mulohaza qildi."
       },
       "dmitry": {
         "name": "Дмитрий Колодаев",
-        "text": "Дмитрий Колодаев: ajoyib posh, masolalar muloqoti chuqur, narx-baqri yaxshiroq.",
-        "textTranslation": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money."
+        "text": "Dmitriy Koladaev: amazing plov, perfect balance of spices, great value for money.",
+        "textTranslation": "Дмитрий Колодаев: ajoyib posh, masolalar muloqoti chuqur, narx-baqri yaxshiroq."
       }
     }
   },

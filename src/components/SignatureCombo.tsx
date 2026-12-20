@@ -34,7 +34,7 @@ export const SignatureCombo = (): JSX.Element => {
             <div key={index} className="flex items-center space-x-3 bg-[#06402B] p-4 rounded-xl border border-emerald-800">
               <CheckCircle className="w-5 h-5 text-[#E67E22] shrink-0" />
               <span className="font-medium text-gray-100">
-                {t(`combo.items.${item.textKey}`, { value: item.valueKey})}
+                {t(`combo.items.${item.textKey}`)}
               </span>
             </div>
           ))}
